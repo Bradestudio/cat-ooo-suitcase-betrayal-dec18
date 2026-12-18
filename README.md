@@ -1,7 +1,7 @@
 # cat-ooo-suitcase-betrayal-dec18
 
 [![make.fun · u-geanvitor1-cat-s-out-of-office-aa7fccc5](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
-[![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Bradestudio/cat-ooo-suitcase-betrayal-dec18/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-of-office-aa7fccc5/leaderboard)
+[![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Bradestudio/cat-ooo-suitcase-betrayal-dec18/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5/leaderboard)
 [![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Bradestudio/cat-ooo-suitcase-betrayal-dec18/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 
 One funny line: the out-of-office auto-reply a cat sets up while its owner
